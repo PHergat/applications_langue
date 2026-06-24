@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pt-1",
+    "prompt": "Que veut dire « Moien » ?",
+    "options": ["Bonjour", "Merci", "Au revoir"],
+    "answer": "Bonjour",
+    "explanation": "Moien est une salutation courante, utilisée à différents moments de la journée."
+  },
+  {
+    "id": "pt-2",
+    "prompt": "Quelle phrase signifie « Je m'appelle Pierre » ?",
+    "options": ["Ech sinn Pierre", "Ech heesche Pierre", "Ech kommen Pierre"],
+    "answer": "Ech heesche Pierre",
+    "explanation": "Ech heesche... sert à donner son nom."
+  },
+  {
+    "id": "pt-3",
+    "prompt": "Comment demander de répéter poliment ?",
+    "options": ["Wou ass dat?", "Kënnt Dir dat widderhuelen?", "Wéi vill kascht dat?"],
+    "answer": "Kënnt Dir dat widderhuelen?",
+    "explanation": "Kënnt Dir... est une forme polie utile."
+  },
+  {
+    "id": "pt-4",
+    "prompt": "« Ech verstinn net » veut dire...",
+    "options": ["Je ne comprends pas", "Je viens de France", "Je voudrais un café"],
+    "answer": "Je ne comprends pas",
+    "explanation": "Phrase de secours importante dès les premières conversations."
+  }
+]

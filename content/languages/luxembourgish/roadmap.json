@@ -1,0 +1,13 @@
+{
+  "languageId": "luxembourgish",
+  "units": [
+    { "id": "unit-01-basics", "file": "unit-01-basics.json" },
+    { "id": "unit-02-introducing-yourself", "file": "unit-02-introducing-yourself.json" },
+    { "id": "unit-03-daily-life", "file": "unit-03-daily-life.json" }
+  ],
+  "plannedUnits": [
+    "Se déplacer et travailler",
+    "Comprendre et répondre",
+    "Langue et culture"
+  ]
+}

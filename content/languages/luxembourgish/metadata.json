@@ -1,0 +1,11 @@
+{
+  "id": "luxembourgish",
+  "name": "Luxembourgeois",
+  "nativeName": "Lëtzebuergesch",
+  "symbol": "LU",
+  "region": "Luxembourg, Lorraine, Grande Région",
+  "description": "Apprendre le luxembourgeois du quotidien, avec sa culture et ses expressions.",
+  "availableLevels": ["Débutant", "A1"],
+  "color": "#8dbf74",
+  "status": "available"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "unit-02-introducing-yourself",
+  "title": "Se présenter",
+  "description": "Nom, origine, métier et questions simples.",
+  "lessons": [
+    {
+      "id": "lbx-02-01",
+      "title": "Donner son nom",
+      "goal": "Dire comment on s'appelle.",
+      "xp": 25,
+      "rule": "« Ech heesche... » veut dire « je m'appelle... ». « Ech sinn... » peut aussi présenter une identité ou une profession.",
+      "vocabulary": [
+        { "term": "Ech heesche", "translation": "Je m'appelle" },
+        { "term": "Numm", "translation": "nom" },
+        { "term": "Wéi heeschs du?", "translation": "Comment t'appelles-tu ?" }
+      ],
+      "exercises": [
+        { "id": "ex-02-01-a", "type": "word_order", "prompt": "Écrivez: Je m'appelle Pierre.", "answer": "Ech heesche Pierre", "words": ["Pierre", "Ech", "heesche"], "explanation": "« heesche » est le verbe utilisé pour le nom.", "skill": "writing" },
+        { "id": "ex-02-01-b", "type": "multiple_choice", "prompt": "Quelle question demande le nom ?", "answer": "Wéi heeschs du?", "options": ["Wéi heeschs du?", "Wou ass dat?", "Wéi vill kascht dat?"], "explanation": "La question contient la même racine que « heesche ».", "skill": "vocabulary" },
+        { "id": "ex-02-01-c", "type": "listening", "prompt": "Écoutez puis écrivez la phrase.", "answer": "Ech heesche Pierre", "explanation": "Écoutez la structure complète plutôt que chaque mot isolé.", "skill": "listening" }
+      ]
+    },
+    {
+      "id": "lbx-02-02",
+      "title": "Dire d'où l'on vient",
+      "goal": "Exprimer son origine simplement.",
+      "xp": 25,
+      "cultureCardId": "culture-grande-region",
+      "vocabulary": [
+        { "term": "Ech kommen aus", "translation": "Je viens de" },
+        { "term": "Frankräich", "translation": "France" },
+        { "term": "Lëtzebuerg", "translation": "Luxembourg" },
+        { "term": "der Lorraine", "translation": "de Lorraine" }
+      ],
+      "exercises": [
+        { "id": "ex-02-02-a", "type": "fill_blank", "prompt": "Complétez: Ech kommen ___ Frankräich.", "answer": "aus", "options": ["aus", "sinn", "net"], "explanation": "« aus » introduit l'origine.", "skill": "vocabulary" },
+        { "id": "ex-02-02-b", "type": "word_order", "prompt": "Écrivez: Je viens du Luxembourg.", "answer": "Ech kommen aus Lëtzebuerg", "words": ["aus", "Lëtzebuerg", "kommen", "Ech"], "explanation": "La structure reste stable: Ech kommen aus...", "skill": "writing" },
+        { "id": "ex-02-02-c", "type": "culture_quiz", "prompt": "Pourquoi cette phrase est-elle utile en Grande Région ?", "answer": "Beaucoup de personnes traversent les frontières pour travailler.", "options": ["Beaucoup de personnes traversent les frontières pour travailler.", "Le luxembourgeois n'a pas de frontières.", "Elle sert uniquement au restaurant."], "explanation": "Le contexte frontalier rend les présentations d'origine très fréquentes.", "skill": "culture" }
+      ]
+    },
+    {
+      "id": "lbx-02-03",
+      "title": "Métier et politesse",
+      "goal": "Dire son métier et demander de répéter.",
+      "xp": 30,
+      "vocabulary": [
+        { "term": "Ech schaffen", "translation": "Je travaille" },
+        { "term": "Kolleg", "translation": "collègue" },
+        { "term": "Kënnt Dir dat widderhuelen?", "translation": "Pouvez-vous répéter ?" }
+      ],
+      "exercises": [
+        { "id": "ex-02-03-a", "type": "multiple_choice", "prompt": "Que signifie « Kënnt Dir dat widderhuelen? »", "answer": "Pouvez-vous répéter ?", "options": ["Pouvez-vous répéter ?", "Où est-ce ?", "Combien ça coûte ?"], "explanation": "Formule polie très utile au travail.", "skill": "listening" },
+        { "id": "ex-02-03-b", "type": "dictation", "prompt": "Écrivez: Ech schaffen hei.", "answer": "Ech schaffen hei", "explanation": "« schaffen » est courant pour parler du travail.", "skill": "writing" },
+        { "id": "ex-02-03-c", "type": "dialogue", "prompt": "Un collègue parle trop vite. Que répondez-vous ?", "answer": "Kënnt Dir dat widderhuelen?", "options": ["Kënnt Dir dat widderhuelen?", "Jo, Merci.", "Ech kommen aus."], "explanation": "Cette réponse signale clairement le besoin de répétition.", "skill": "vocabulary" }
+      ]
+    }
+  ]
+}

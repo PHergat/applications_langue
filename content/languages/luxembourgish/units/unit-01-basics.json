@@ -1,0 +1,61 @@
+{
+  "id": "unit-01-basics",
+  "title": "Premiers mots",
+  "description": "Saluer, remercier et reconnaître les sons de base.",
+  "lessons": [
+    {
+      "id": "lbx-01-01",
+      "title": "Dire bonjour",
+      "goal": "Saluer et quitter une conversation simplement.",
+      "xp": 20,
+      "rule": "« Moien » sert souvent de bonjour. « Äddi » sert à dire au revoir.",
+      "vocabulary": [
+        { "term": "Moien", "translation": "Bonjour" },
+        { "term": "Äddi", "translation": "Au revoir" },
+        { "term": "Merci", "translation": "Merci" },
+        { "term": "Jo", "translation": "Oui" },
+        { "term": "Nee", "translation": "Non" }
+      ],
+      "cultureCardId": "culture-multilinguisme",
+      "exercises": [
+        { "id": "ex-01-01-a", "type": "multiple_choice", "prompt": "Choisissez la traduction de « Moien ».", "answer": "Bonjour", "options": ["Bonjour", "Au revoir", "Je ne comprends pas"], "explanation": "Moien est la salutation la plus utile pour commencer.", "skill": "vocabulary" },
+        { "id": "ex-01-01-b", "type": "matching", "prompt": "Associez les mots.", "answer": "matched", "pairs": [{ "left": "Äddi", "right": "Au revoir" }, { "left": "Jo", "right": "Oui" }, { "left": "Nee", "right": "Non" }], "explanation": "Ces trois mots reviennent très souvent dans les échanges courts.", "skill": "vocabulary" },
+        { "id": "ex-01-01-c", "type": "listening", "prompt": "Écoutez puis écrivez le mot entendu.", "answer": "Moien", "explanation": "La V1 utilise la synthèse vocale si aucun audio natif n'est fourni.", "skill": "listening" }
+      ]
+    },
+    {
+      "id": "lbx-01-02",
+      "title": "Première phrase",
+      "goal": "Former une phrase courte avec « Ech sinn ».",
+      "xp": 25,
+      "rule": "« Ech sinn » veut dire « je suis ». L'ordre reste simple: sujet + verbe + information.",
+      "vocabulary": [
+        { "term": "Ech", "translation": "Je" },
+        { "term": "sinn", "translation": "suis" },
+        { "term": "gutt", "translation": "bien" },
+        { "term": "Wéi geet et?", "translation": "Comment ça va ?" }
+      ],
+      "exercises": [
+        { "id": "ex-01-02-a", "type": "word_order", "prompt": "Remettez les mots dans l'ordre: « Je suis Pierre ».", "answer": "Ech sinn Pierre", "words": ["Pierre", "sinn", "Ech"], "explanation": "En luxembourgeois, la phrase simple commence ici par « Ech sinn ».", "skill": "writing" },
+        { "id": "ex-01-02-b", "type": "fill_blank", "prompt": "Complétez: Ech ___ Pierre.", "answer": "sinn", "options": ["sinn", "Moien", "Nee"], "explanation": "« sinn » est le verbe être avec « ech ».", "skill": "vocabulary" },
+        { "id": "ex-01-02-c", "type": "dictation", "prompt": "Écrivez la phrase: Ech sinn gutt.", "answer": "Ech sinn gutt", "explanation": "Cette phrase permet de répondre simplement à « Wéi geet et? ».", "skill": "writing" }
+      ]
+    },
+    {
+      "id": "lbx-01-03",
+      "title": "Comprendre une réponse",
+      "goal": "Reconnaître les réponses courtes positives et négatives.",
+      "xp": 20,
+      "vocabulary": [
+        { "term": "gutt", "translation": "bien" },
+        { "term": "net", "translation": "ne pas" },
+        { "term": "Ech verstinn net", "translation": "Je ne comprends pas" }
+      ],
+      "exercises": [
+        { "id": "ex-01-03-a", "type": "multiple_choice", "prompt": "« Ech verstinn net » signifie...", "answer": "Je ne comprends pas", "options": ["Je ne comprends pas", "Je vais bien", "Je viens du Luxembourg"], "explanation": "Phrase essentielle quand la conversation va trop vite.", "skill": "vocabulary" },
+        { "id": "ex-01-03-b", "type": "find_error", "prompt": "Corrigez l'erreur: Ech Moien net.", "answer": "Ech verstinn net", "explanation": "La phrase correcte utilise le verbe « verstinn ».", "skill": "writing" },
+        { "id": "ex-01-03-c", "type": "dialogue", "prompt": "Quel choix répond poliment si vous ne comprenez pas ?", "answer": "Ech verstinn net.", "options": ["Ech verstinn net.", "Wéi vill kascht dat?", "Äddi."], "explanation": "Cette phrase est un filet de sécurité utile dès le départ.", "skill": "vocabulary" }
+      ]
+    }
+  ]
+}

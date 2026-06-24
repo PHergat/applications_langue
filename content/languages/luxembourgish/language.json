@@ -1,0 +1,12 @@
+{
+  "id": "luxembourgish",
+  "name": "Luxembourgeois",
+  "nativeName": "Lëtzebuergesch",
+  "symbol": "LU",
+  "region": "Luxembourg, Lorraine, Grande Région",
+  "variants": ["standard luxembourgeois", "usages de la Grande Région"],
+  "description": "Apprendre le luxembourgeois utile au quotidien, au travail et dans les échanges transfrontaliers.",
+  "availableLevels": ["Débutant", "A1"],
+  "color": "#8dbf74",
+  "audio": { "status": "tts_fallback", "locale": "lb-LU" }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "culture-multilinguisme",
+    "title": "Un pays naturellement multilingue",
+    "type": "pratique culturelle",
+    "body": "Au Luxembourg, le luxembourgeois cohabite avec le français et l'allemand. Dans une même journée, on peut entendre plusieurs langues selon le contexte: famille, administration, travail ou commerce.",
+    "xp": 8,
+    "quiz": {
+      "id": "culture-quiz-1",
+      "type": "culture_quiz",
+      "prompt": "Quelle idée décrit le mieux le Luxembourg linguistique ?",
+      "answer": "Plusieurs langues se côtoient dans la vie quotidienne.",
+      "options": ["Plusieurs langues se côtoient dans la vie quotidienne.", "Une seule langue est utilisée partout.", "Le luxembourgeois n'est jamais parlé."],
+      "explanation": "La compétence culturelle consiste aussi à savoir changer de registre selon la situation.",
+      "skill": "culture"
+    }
+  },
+  {
+    "id": "culture-grande-region",
+    "title": "La Grande Région",
+    "type": "contexte transfrontalier",
+    "body": "Le luxembourgeois est utile au-delà du Luxembourg, notamment pour comprendre certains échanges dans les zones proches et dans les environnements de travail transfrontaliers.",
+    "xp": 8,
+    "quiz": {
+      "id": "culture-quiz-2",
+      "type": "culture_quiz",
+      "prompt": "Pourquoi apprendre des phrases de présentation dès le début ?",
+      "answer": "Parce que l'origine et le trajet quotidien reviennent souvent dans les conversations.",
+      "options": ["Parce que l'origine et le trajet quotidien reviennent souvent dans les conversations.", "Parce que cela remplace toute grammaire.", "Parce que les salutations sont inutiles."],
+      "explanation": "Les premières phrases doivent servir très vite dans de vraies interactions.",
+      "skill": "culture"
+    }
+  },
+  {
+    "id": "culture-french-words",
+    "title": "Des influences visibles",
+    "type": "origine des mots",
+    "body": "Certains mots ou usages luxembourgeois montrent des influences allemandes, françaises et franciques. L'objectif est de repérer ces ponts sans supposer que tout se traduit mot à mot.",
+    "xp": 8,
+    "quiz": {
+      "id": "culture-quiz-3",
+      "type": "culture_quiz",
+      "prompt": "Quelle attitude aide le plus ?",
+      "answer": "Observer les ressemblances, mais vérifier le sens réel.",
+      "options": ["Observer les ressemblances, mais vérifier le sens réel.", "Deviner toujours depuis le français.", "Ignorer les mots proches."],
+      "explanation": "Les ressemblances sont des appuis, pas des garanties.",
+      "skill": "culture"
+    }
+  }
+]

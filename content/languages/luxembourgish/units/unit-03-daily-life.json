@@ -1,0 +1,59 @@
+{
+  "id": "unit-03-daily-life",
+  "title": "Vie quotidienne",
+  "description": "Courses, café, restaurant, chiffres et demandes utiles.",
+  "lessons": [
+    {
+      "id": "lbx-03-01",
+      "title": "Au café",
+      "goal": "Commander quelque chose simplement.",
+      "xp": 30,
+      "vocabulary": [
+        { "term": "Ech hätt gär", "translation": "Je voudrais" },
+        { "term": "e Kaffi", "translation": "un café" },
+        { "term": "Waasser", "translation": "eau" },
+        { "term": "w.e.g.", "translation": "s'il vous plaît" }
+      ],
+      "cultureCardId": "culture-french-words",
+      "exercises": [
+        { "id": "ex-03-01-a", "type": "word_order", "prompt": "Écrivez: Je voudrais un café.", "answer": "Ech hätt gär e Kaffi", "words": ["gär", "Ech", "e", "Kaffi", "hätt"], "explanation": "« Ech hätt gär... » est une formule polie pour commander.", "skill": "writing" },
+        { "id": "ex-03-01-b", "type": "fill_blank", "prompt": "Complétez: Ech hätt gär ___ Waasser.", "answer": "e", "options": ["e", "aus", "net"], "explanation": "Dans cette démonstration, on retient surtout la formule de demande.", "skill": "vocabulary" },
+        { "id": "ex-03-01-c", "type": "listening", "prompt": "Écoutez puis écrivez: e Kaffi.", "answer": "e Kaffi", "explanation": "Certains mots du quotidien ressemblent à l'allemand ou au français, mais la prononciation change.", "skill": "listening" }
+      ]
+    },
+    {
+      "id": "lbx-03-02",
+      "title": "Prix et chiffres",
+      "goal": "Demander un prix.",
+      "xp": 30,
+      "vocabulary": [
+        { "term": "Wéi vill kascht dat?", "translation": "Combien ça coûte ?" },
+        { "term": "een", "translation": "un" },
+        { "term": "zwee", "translation": "deux" },
+        { "term": "dräi", "translation": "trois" }
+      ],
+      "exercises": [
+        { "id": "ex-03-02-a", "type": "multiple_choice", "prompt": "Quelle phrase demande le prix ?", "answer": "Wéi vill kascht dat?", "options": ["Wéi vill kascht dat?", "Wou ass dat?", "Ech verstinn net."], "explanation": "« kascht » indique le coût.", "skill": "vocabulary" },
+        { "id": "ex-03-02-b", "type": "matching", "prompt": "Associez les chiffres.", "answer": "matched", "pairs": [{ "left": "een", "right": "un" }, { "left": "zwee", "right": "deux" }, { "left": "dräi", "right": "trois" }], "explanation": "Les trois premiers chiffres suffisent pour commencer de petits achats.", "skill": "vocabulary" },
+        { "id": "ex-03-02-c", "type": "dictation", "prompt": "Écrivez la question: Wéi vill kascht dat?", "answer": "Wéi vill kascht dat", "explanation": "La ponctuation n'est pas bloquante dans la V1.", "skill": "writing" }
+      ]
+    },
+    {
+      "id": "lbx-03-03",
+      "title": "Trouver son chemin",
+      "goal": "Demander où se trouve un lieu.",
+      "xp": 30,
+      "vocabulary": [
+        { "term": "Wou ass ...?", "translation": "Où est ... ?" },
+        { "term": "d'Gare", "translation": "la gare" },
+        { "term": "riets", "translation": "à droite" },
+        { "term": "lénks", "translation": "à gauche" }
+      ],
+      "exercises": [
+        { "id": "ex-03-03-a", "type": "word_order", "prompt": "Écrivez: Où est la gare ?", "answer": "Wou ass d'Gare", "words": ["d'Gare", "ass", "Wou"], "explanation": "« Wou ass... ? » est la base pour demander un lieu.", "skill": "writing" },
+        { "id": "ex-03-03-b", "type": "multiple_choice", "prompt": "« lénks » signifie...", "answer": "à gauche", "options": ["à gauche", "à droite", "tout droit"], "explanation": "Retenez l'opposition lénks / riets.", "skill": "vocabulary" },
+        { "id": "ex-03-03-c", "type": "dialogue", "prompt": "Vous cherchez la gare. Que demandez-vous ?", "answer": "Wou ass d'Gare?", "options": ["Wou ass d'Gare?", "Ech hätt gär e Kaffi.", "Ech heesche Pierre."], "explanation": "La question contient le lieu recherché.", "skill": "vocabulary" }
+      ]
+    }
+  ]
+}
